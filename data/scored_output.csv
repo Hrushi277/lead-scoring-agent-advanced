@@ -1,0 +1,6 @@
+name,title,company,person_location,company_hq,funding_stage,uses_invitro,open_to_nams,published_recent_paper,paper_keywords,linkedin,propensity_score,rank
+Dr. Alice Morgan,Director of Toxicology,BioNova Therapeutics,Boston,Cambridge,Series B,Yes,Yes,Yes,liver toxicity;3D cell culture,https://linkedin.com/in/alicemorgan,100,1
+Dr. Emily Chen,Head of Safety Assessment,Helix Pharma,Cambridge,Cambridge,Series A,Yes,Yes,Yes,DILI;hepatic spheroids,https://linkedin.com/in/emilychen,100,2
+Dr. Mark Thompson,Principal Scientist,NeoGenix,Basel,Basel,IPO,Yes,No,Yes,organ-on-chip,https://linkedin.com/in/markthompson,75,3
+Dr. Sofia Alvarez,Junior Scientist,UniLab Research,Madrid,Madrid,Grant,No,No,Yes,toxicology screening,https://linkedin.com/in/sofiaalvarez,25,4
+Dr. Rahul Mehta,Senior Scientist,StartBio Labs,Austin,San Diego,Seed,No,Yes,No,drug metabolism,https://linkedin.com/in/rahulmehta,10,5
